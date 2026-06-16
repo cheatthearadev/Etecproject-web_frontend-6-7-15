@@ -1,0 +1,381 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ហាងសម្ភារះកីឡា</title>
+  <!-- Bootstrap 5 + Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+  <!-- custom polish (optional) -->
+  <style>
+    body {
+      background: #f8f9fa;
+      font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', sans-serif;
+    }
+    .hero-football {
+      background: linear-gradient(145deg, #0b2b1e 0%, #1d4a33 100%);
+      color: white;
+      padding: 3rem 1rem;
+      border-bottom: 4px solid #ffc107;
+    }
+    .product-card {
+      transition: transform 0.2s ease, box-shadow 0.2s;
+      border: none;
+      border-radius: 1rem;
+      overflow: hidden;
+      background: white;
+      box-shadow: 0 6px 14px rgba(0, 0, 0, 0.03);
+    }
+    .product-card:hover {
+      transform: translateY(-6px);
+      box-shadow: 0 16px 28px rgba(0, 0, 0, 0.07);
+    }
+    .club-badge {
+      font-size: 1.8rem;
+      line-height: 1;
+      margin-right: 0.2rem;
+    }
+    .price-tag {
+      font-weight: 700;
+      color: #1d4a33;
+      font-size: 1.3rem;
+    }
+    .old-price {
+      text-decoration: line-through;
+      color: #adb5bd;
+      font-size: 0.95rem;
+      margin-right: 0.3rem;
+    }
+    .bg-footy {
+      background-color: #1d4a33;
+    }
+    .btn-footy {
+      background-color: #1d4a33;
+      border-color: #1d4a33;
+      color: white;
+      font-weight: 600;
+      transition: 0.2s;
+    }
+    .btn-footy:hover {
+      background-color: #0f2f1f;
+      border-color: #0b2b1e;
+      color: #ffc107;
+    }
+    .btn-outline-footy {
+      border: 2px solid #1d4a33;
+      color: #1d4a33;
+      font-weight: 600;
+    }
+    .btn-outline-footy:hover {
+      background-color: #1d4a33;
+      color: white;
+    }
+    .section-title {
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      border-left: 8px solid #ffc107;
+      padding-left: 1rem;
+    }
+    .star-rating i {
+      color: #ffb800;
+      letter-spacing: 2px;
+    }
+    .footer-links a {
+      color: #ced4da;
+      text-decoration: none;
+    }
+    .footer-links a:hover {
+      color: #ffc107;
+    }
+    @media (max-width: 576px) {
+      .hero-football h1 {
+        font-size: 2rem;
+      }
+    }
+  </style>
+</head>
+<body>
+<nav class="navbar navbar-expand-lg navbar-dark bg-footy shadow-sm">
+  <div class="container">
+    <a class="navbar-brand fw-bold fs-3" href="#">
+      <i class="bi bi-shield-fill-check me-2" style="color: #ffc107;">សម្ភារះកីឡា</i>
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarContent">
+      <ul class="navbar-nav ms-auto mb-2 mb-lg-0 align-items-center">
+        <li class="nav-item"><a class="nav-link active" href="#"><i class="bi bi-house-fill me-1"></i>Home</a></li>
+        <li class="nav-item"><a class="nav-link" href="#jerseys"><i class="bi bi-grid-fill me-1"></i>Jerseys</a></li>
+        <li class="nav-item"><a class="nav-link" href="#boots"><i class="bi bi-lightning-fill me-1"></i>Boots</a></li>
+        <li class="nav-item"><a class="nav-link" href="#accessories"><i class="bi bi-bag-fill me-1"></i>Accessories</a></li>
+        <li class="nav-item ms-lg-2">
+          <a class="btn btn-outline-light btn-sm rounded-pill px-3 d-flex align-items-center" href="#">
+            <i class="bi bi-cart3 me-2"></i><span class="badge bg-warning text-dark">3</span>
+          </a>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+<section class="hero-football">
+  <div class="container">
+    <div class="row align-items-center g-4">
+      <div class="col-md-6">
+        <span class="badge bg-warning text-dark fs-6 mb-2"><i class="bi bi-trophy-fill me-1"></i> new collection</span>
+        <h1 class="display-5 fw-bold">មានលក់សម្ភារះកីឡា<br>គ្រប់ប្រភេទ​ តាមតម្រូវការរបស់លោកអ្នក</h1>
+        <p class="lead mb-3"></p>
+        <div class="d-flex flex-wrap gap-2">
+          <a href="#jerseys" class="btn btn-warning btn-lg fw-semibold px-4 py-2"><i class="bi bi-arrow-right-circle me-2"></i>Shop jerseys</a>
+          <a href="#boots" class="btn btn-outline-light btn-lg px-4 py-2"><i class="bi bi-lightning me-2"></i>Latest boots</a>
+        </div>
+      </div>
+      <div class="col-md-6 text-center">
+        <img src="https://i.pinimg.com/1200x/a7/c8/fa/a7c8fa630c58629e7aad113c5c857caf.jpg" alt="football action" class="img-fluid rounded-4 shadow-lg" width="70%">
+      </div>
+    </div>
+  </div>
+</section>
+<div class="container mt-4">
+  <div class="d-flex flex-wrap justify-content-center gap-2 mb-3">
+    <span class="badge bg-footy fs-6 px-3 py-2"><i class="bi bi-funnel-fill me-1"></i>Filter</span>
+    <button class="btn btn-sm btn-outline-footy rounded-pill px-3 active">All</button>
+    <button class="btn btn-sm btn-outline-footy rounded-pill px-3">Jersey</button>
+    <button class="btn btn-sm btn-outline-footy rounded-pill px-3">Boots</button>
+    <button class="btn btn-sm btn-outline-footy rounded-pill px-3">Gloves</button>
+    <button class="btn btn-sm btn-outline-footy rounded-pill px-3">Shin guards</button>
+  </div>
+</div>
+<main class="container my-4">
+  <h2 class="section-title mb-4 mt-2" id="jerseys"><i class="bi bi-shirt-fill me-2"></i>អាវកីឡា</h2>
+  <div class="row g-4">
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <div class="position-relative">
+          <img src="https://i.pinimg.com/736x/57/05/97/570597072e6135803e597fb8f6c318b9.jpg" class="card-img-top" alt="home jersey" width="70%">
+          <span class="position-absolute top-0 end-0 bg-warning text-dark m-2 badge"><i class="bi bi-star-fill"></i> TOP</span>
+        </div>
+        <div class="card-body pb-2">
+          <div class="d-flex justify-content-between align-items-start">
+            <div>
+              <h6 class="card-title fw-bold mb-0">franch</h6>
+              <span class="badge bg-light text-dark border"><i class="bi bi-flag-fill me-1"></i>Pro quality</span>
+            </div>
+            <div class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-half"></i></div>
+          </div>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-droplet"></i> Dri‑fit, breathable</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span><span class="old-price">$89</span> <span class="price-tag">$59</span></span>
+            <span class="badge bg-success">-34%</span>
+          </div>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus me-1"></i>Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://i.pinimg.com/736x/5d/6b/db/5d6bdbb5b9dd88186e78c85c86afece6.jpg" class="card-img-top" alt="away jersey" width="80%">
+        <div class="card-body pb-2">
+          <h6 class="card-title fw-bold mb-0">Japan</h6>
+          <span class="badge bg-light text-dark border"><i class="bi bi-lightning-fill me-1"></i>Limited</span>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-wind"></i> Ultra‑light</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span class="price-tag">$74</span>
+            <span class="star-rating"><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star-fill"></i><i class="bi bi-star"></i></span>
+          </div>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus me-1"></i>Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://i.pinimg.com/736x/ce/bb/27/cebb270aa521f1ea22ae7278d198204b.jpg" class="card-img-top" alt="third jersey">
+        <div class="card-body pb-2">
+          <h6 class="card-title fw-bold mb-0">Senaigal</h6>
+          <span class="badge bg-light text-dark border"><i class="bi bi-cup-fill me-1"></i>retro</span>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-award"></i> Special edition</p>
+          <div class="d-flex justify-content-between align-items-center mt-2">
+            <span><span class="old-price">$99</span> <span class="price-tag">$69</span></span>
+          </div>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus me-1"></i>Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://i.pinimg.com/1200x/b5/55/d9/b555d92562aebda654ee03cd4497eb23.jpg" class="card-img-top" alt="goalie jersey">
+        <div class="card-body pb-2">
+          <h6 class="card-title fw-bold mb-0">Agentina</h6>
+          <span class="badge bg-warning text-dark"><i class="bi bi-shield-fill"></i> padded</span>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-hand-index-thumb"></i> Elbow protection</p>
+          <div class="price-tag">$89</div>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus me-1"></i>Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <h2 class="section-title mb-4 mt-5" id="boots"><i class="bi bi-lightning-fill me-2"></i>ស្បែកជើងកីឡា</h2>
+  <div class="row g-4">
+    <!-- boot 1 -->
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://i.pinimg.com/736x/2c/79/46/2c7946a7e60a5b402c6ad04ed92c3478.jpg" class="card-img-top" alt="speed boots">
+        <div class="card-body pb-2">
+          <h6 class="card-title fw-bold">Nike</h6>
+          <span class="badge bg-dark text-white">FG / AG</span>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-speedometer2"></i> Carbon soleplate</p>
+          <span class="price-tag">$219</span>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus"></i> Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://i.pinimg.com/1200x/d8/50/2f/d8502fe854e066b542aec18988a336d6.jpg" class="card-img-top" alt="control boots">
+        <div class="card-body pb-2">
+          <h6 class="card-title fw-bold">Nike</h6>
+          <span class="badge bg-light text-dark border">K-leather</span>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-dot"></i> Premium touch</p>
+          <span class="price-tag">$189</span>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus"></i> Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://i.pinimg.com/736x/2c/79/46/2c7946a7e60a5b402c6ad04ed92c3478.jpg" class="card-img-top" alt="gk gloves">
+        <div class="card-body pb-2">
+          <h6 class="card-title fw-bold">Nike</h6>
+          <span class="badge bg-danger text-white">4mm latex</span>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-hand-index"></i> finger save</p>
+          <span class="price-tag">$49</span>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus"></i> Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+    <div class="col-sm-6 col-lg-3">
+      <div class="card product-card h-100">
+        <img src="https://i.pinimg.com/736x/7a/80/75/7a807573f5a9d8ece735956fd071030f.jpg" class="card-img-top" alt="instep">
+        <div class="card-body pb-2">
+          <h6 class="card-title fw-bold">Nike</h6>
+          <span class="badge bg-warning text-dark">shin</span>
+          <p class="card-text text-muted small mt-2"><i class="bi bi-shield-fill-check"></i> impact resistant</p>
+          <span class="price-tag">$34</span>
+        </div>
+        <div class="card-footer bg-transparent border-0 pt-0 d-flex gap-2">
+          <button class="btn btn-footy btn-sm w-100"><i class="bi bi-cart-plus"></i> Cart</button>
+          <button class="btn btn-outline-secondary btn-sm"><i class="bi bi-heart"></i></button>
+        </div>
+      </div>
+    </div>
+  </div>
+  <h2 class="section-title mb-4 mt-5" id="accessories"><i class="bi bi-bag-fill me-2"></i>សម្ភារកីឡា</h2>
+  <div class="row g-4">
+    <div class="col-6 col-md-3">
+      <div class="card product-card p-2 text-center">
+        <img src="https://i.pinimg.com/1200x/40/d3/7d/40d37d8103785ecadf61e1ab243b21b3.jpg" class="card-img-top" alt="ball">
+        <h6 class="fw-bold mt-2">Match ball</h6>
+        <span class="price-tag">$39</span>
+        <button class="btn btn-sm btn-footy mt-2 w-100">Add</button>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card product-card p-2 text-center">
+        <img src="https://i.pinimg.com/1200x/27/16/bf/2716bf645b8ad32f79cc5411c1ad719a.jpg" class="card-img-top" alt="bag">
+        <h6 class="fw-bold mt-2">World Cup Decor Keychain</h6>
+        <span class="price-tag">$54</span>
+        <button class="btn btn-sm btn-footy mt-2 w-100">Add</button>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card product-card p-2 text-center">
+        <img src="https://i.pinimg.com/1200x/17/35/f4/1735f408ebb690a8686b07393ceffc29.jpg" class="card-img-top" alt="cap">
+        <h6 class="fw-bold mt-2">Nike Sportswear</h6>
+        <span class="price-tag">$24</span>
+        <button class="btn btn-sm btn-footy mt-2 w-100">Add</button>
+      </div>
+    </div>
+    <div class="col-6 col-md-3">
+      <div class="card product-card p-2 text-center">
+        <img src="https://i.pinimg.com/736x/fe/95/55/fe9555d009d89965f66334719a0ecbc5.jpg" class="card-img-top" alt="scarf">
+        <h6 class="fw-bold mt-2">Supporter scarf</h6>
+        <span class="price-tag">$19</span>
+        <button class="btn btn-sm btn-footy mt-2 w-100">Add</button>
+      </div>
+    </div>
+  </div>
+  <div class="bg-footy text-white rounded-4 p-4 my-5 d-flex flex-wrap justify-content-between align-items-center">
+    <div>
+      <h4 class="mb-0 fw-bold"><i class="bi bi-megaphone-fill me-2"></i>Free shipping over $99</h4>
+      <p class="mb-0 opacity-75">Use code FOOTY10 for 10% off your first order</p>
+    </div>
+    <a href="#" class="btn btn-warning fw-semibold mt-2 mt-md-0">Shop now →</a>
+  </div>
+</main>
+<footer class="bg-dark text-white pt-5 pb-3 mt-5">
+  <div class="container">
+    <div class="row g-4">
+      <div class="col-md-4">
+        <h5 class="fw-bold"><i class="bi bi-shield-fill-check me-2 text-warning"></i>ហាងសម្ភារះកីឡា</h5>
+        <p class="small opacity-75">Your game, your gear. The best football equipment, boots and style since 2022.</p>
+        <div>
+          <i class="bi bi-facebook me-2"></i>
+          <i class="bi bi-instagram me-2"></i>
+          <i class="bi bi-twitter-x me-2"></i>
+          <i class="bi bi-tiktok"></i>
+        </div>
+      </div>
+      <div class="col-md-2">
+        <h6 class="fw-bold">Shop</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">Jerseys</a></li>
+          <li><a href="#">Boots</a></li>
+          <li><a href="#">Gloves</a></li>
+          <li><a href="#">Accessories</a></li>
+        </ul>
+      </div>
+      <div class="col-md-2">
+        <h6 class="fw-bold">Help</h6>
+        <ul class="list-unstyled footer-links">
+          <li><a href="#">Contact</a></li>
+          <li><a href="#">Returns</a></li>
+          <li><a href="#">Size guide</a></li>
+        </ul>
+      </div>
+      <div class="col-md-4">
+        <h6 class="fw-bold">Stay in the game</h6>
+        <div class="input-group mb-2">
+          <input type="email" class="form-control" placeholder="your@email.com" aria-label="email">
+          <button class="btn btn-warning" type="button">Subscribe</button>
+        </div>
+        <p class="small opacity-50">Get 15% off your next order.</p>
+      </div>
+    </div>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
+```
